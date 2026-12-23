@@ -1,0 +1,5 @@
+{
+  "name": "sakura-denia-themes",
+  "owner": { "name": "Aarontzk" },
+  "plugins": [{ "name": "sakura-denia", "source": "./" }]
+}
